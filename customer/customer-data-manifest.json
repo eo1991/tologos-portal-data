@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sha256": "70075fd044c8365f7a0bad0ad33c7377ececbb5ac606a37a6c3e0555b8125a2e",
+  "sha256": "67f5bed131d635a9ccf118fb06170fb98d57b81c74c7e1aac1467482ab3a26b3",
   "bytes": 19003199,
   "parts": [
     "customer-data.part0.json",
@@ -11,5 +11,5 @@
     "customer-data.part5.json",
     "customer-data.part6.json"
   ],
-  "updatedAt": "2026-12-02T22:00:42.281Z"
+  "updatedAt": "2026-12-03T08:01:12.985Z"
 }
