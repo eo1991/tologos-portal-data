@@ -1,6 +1,6 @@
 {
  "version": 1,
- "sha256": "fe49bf97e4015a4475383299493fb38945c6fb058554095745d9a69cd1ae8335",
+ "sha256": "82d538f1323d94d8daca79d0815d6b5dc85be6a4afbfd668f227222b8053b897",
  "bytes": 22877352,
  "parts": [
   "portal-data.part0.json",
@@ -12,5 +12,5 @@
   "portal-data.part6.json",
   "portal-data.part7.json"
  ],
- "updatedAt": "2026-12-21T03:58:50.184Z"
+ "updatedAt": "2026-12-21T04:13:25.970Z"
 }
